@@ -1,0 +1,102 @@
+[
+  {
+    "nim": "20241320004",
+    "nama": "Muhammad Dzikri Sagara",
+    "prodi": "Sistem Informasi",
+    "nilai": [
+      {
+        "kode_mk": "SI501",
+        "nilai": 90.0
+      },
+      {
+        "kode_mk": "SI502",
+        "nilai": 85.0
+      },
+      {
+        "kode_mk": "SI503",
+        "nilai": 88.0
+      }
+    ],
+    "rata_rata": 87.67
+  },
+  {
+    "nim": "20241320030",
+    "nama": "Muhammad Alamsyah",
+    "prodi": "Sistem Informasi",
+    "nilai": [
+      {
+        "kode_mk": "SI501",
+        "nilai": 82.0
+      },
+      {
+        "kode_mk": "SI502",
+        "nilai": 78.0
+      },
+      {
+        "kode_mk": "SI503",
+        "nilai": 85.0
+      }
+    ],
+    "rata_rata": 81.67
+  },
+  {
+    "nim": "20241320038",
+    "nama": "Fakhry Ahmad Fauzan",
+    "prodi": "Teknik Informatika",
+    "nilai": [
+      {
+        "kode_mk": "SI501",
+        "nilai": 88.0
+      },
+      {
+        "kode_mk": "SI502",
+        "nilai": 92.0
+      },
+      {
+        "kode_mk": "SI503",
+        "nilai": 84.0
+      }
+    ],
+    "rata_rata": 88.0
+  },
+  {
+    "nim": "20241320039",
+    "nama": "Jilan Jalilah",
+    "prodi": "Sistem Informasi",
+    "nilai": [
+      {
+        "kode_mk": "SI501",
+        "nilai": 95.0
+      },
+      {
+        "kode_mk": "SI502",
+        "nilai": 90.0
+      },
+      {
+        "kode_mk": "SI503",
+        "nilai": 93.0
+      }
+    ],
+    "rata_rata": 92.67
+  },
+  {
+    "nim": "20241320034",
+    "nama": "Keysha Aprilya Salsabila",
+    "prodi": "Manajemen Informatika",
+    "nilai": [
+      {
+        "kode_mk": "SI501",
+        "nilai": 80.0
+      },
+      {
+        "kode_mk": "SI502",
+        "nilai": 84.0
+      },
+      {
+        "kode_mk": "SI503",
+        "nilai": 79.0
+      }
+    ],
+    "rata_rata": 81.0
+  }
+]

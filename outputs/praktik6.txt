@@ -1,0 +1,8 @@
+=== Demo Kelas FileManager ===
+[OK] write_csv  : buku.csv ditulis (3 baris)
+[OK] read_csv   : terbaca 3 baris, contoh: {'kode': 'BK001', 'judul': 'Pemrograman Python', 'stok': '10'}
+[OK] write_json : ringkasan_buku.json ditulis
+[OK] read_json  : {'total_judul': 3, 'total_stok': 22}
+[OK] backup     : buku.csv -> buku.csv.bak
+[!]  buku.csv dikosongkan (simulasi data rusak), sisa 0 baris
+[OK] restore    : buku.csv pulih, kembali 3 baris

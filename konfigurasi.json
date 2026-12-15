@@ -1,0 +1,11 @@
+{
+  "aplikasi": "SI Akademik",
+  "versi": "1.1.0",
+  "debug": false,
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "nama": "si_akademik"
+  },
+  "maks_koneksi": 100
+}

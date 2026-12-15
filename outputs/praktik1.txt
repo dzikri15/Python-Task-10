@@ -1,0 +1,11 @@
+=== Rata-rata Gaji per Jabatan ===
+Membaca 12 data karyawan dari karyawan.csv
+
+Jabatan        Jumlah    Rata-rata Gaji
+-----------------------------------------
+Manager             2     Rp 15.000.000
+Supervisor          3      Rp 9.500.000
+Staff               5      Rp 6.200.000
+Admin               2      Rp 4.750.000
+-----------------------------------------
+TOTAL              12      Rp 8.250.000

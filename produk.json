@@ -1,0 +1,30 @@
+[
+  {
+    "Kode": "PRD001",
+    "Nama": "Laptop ASUS Vivobook",
+    "Kategori": "Elektronik",
+    "Harga": 8500000,
+    "Stok": 12
+  },
+  {
+    "Kode": "PRD002",
+    "Nama": "Mouse Wireless Logitech",
+    "Kategori": "Elektronik",
+    "Harga": 250000,
+    "Stok": 45
+  },
+  {
+    "Kode": "PRD003",
+    "Nama": "Meja Kerja Kayu Jati",
+    "Kategori": "Furnitur",
+    "Harga": 1750000,
+    "Stok": 8
+  },
+  {
+    "Kode": "PRD004",
+    "Nama": "Kursi Ergonomis",
+    "Kategori": "Furnitur",
+    "Harga": 1250000,
+    "Stok": 15
+  }
+]

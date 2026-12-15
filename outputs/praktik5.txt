@@ -1,0 +1,14 @@
+=== Gabung Data Mahasiswa + Nilai ===
+[PERINGATAN] NIM 20241320999 tidak ditemukan, baris dilewati
+[PERINGATAN] Nilai 'delapan puluh' bukan angka, baris dilewati
+[PERINGATAN] Nilai 105 di luar rentang 0-100, baris dilewati
+Membaca 5 data mahasiswa, 18 baris nilai
+Hasil penggabungan disimpan ke hasil_gabungan.json
+
+NIM          Nama                        MK  Rata-rata
+------------------------------------------------------
+20241320004  Muhammad Dzikri Sagara       3      87.67
+20241320030  Muhammad Alamsyah            3      81.67
+20241320038  Fakhry Ahmad Fauzan          3      88.00
+20241320039  Jilan Jalilah                3      92.67
+20241320034  Keysha Aprilya Salsabila     3      81.00

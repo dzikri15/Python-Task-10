@@ -1,0 +1,21 @@
+=== Sistem Logging Harian ===
+Rotasi file log berdasarkan tanggal:
+  kemarin : logs/log_2026-12-14.txt
+  hari ini: logs/log_2026-12-15.txt
+  besok   : logs/log_2026-12-16.txt
+
+Menulis log aktivitas hari ini:
+  [2026-12-15 09:14:36] [INFO] Aplikasi SI Akademik dimulai
+  [2026-12-15 09:14:36] [INFO] User dzikri15 berhasil login
+  [2026-12-15 09:14:36] [DEBUG] Query data mahasiswa: 5 baris ditemukan
+  [2026-12-15 09:14:36] [WARNING] Stok produk PRD003 tersisa 8 unit
+  [2026-12-15 09:14:36] [ERROR] Gagal terhubung ke server email
+  [2026-12-15 09:14:36] [INFO] Backup database selesai
+
+Isi file logs/log_2026-12-15.txt:
+  [2026-12-15 09:14:36] [INFO] Aplikasi SI Akademik dimulai
+  [2026-12-15 09:14:36] [INFO] User dzikri15 berhasil login
+  [2026-12-15 09:14:36] [DEBUG] Query data mahasiswa: 5 baris ditemukan
+  [2026-12-15 09:14:36] [WARNING] Stok produk PRD003 tersisa 8 unit
+  [2026-12-15 09:14:36] [ERROR] Gagal terhubung ke server email
+  [2026-12-15 09:14:36] [INFO] Backup database selesai

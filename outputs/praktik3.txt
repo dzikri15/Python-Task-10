@@ -1,0 +1,14 @@
+=== Konversi CSV ke JSON ===
+File sumber : produk.csv
+File tujuan : produk.json
+Berhasil mengkonversi 4 baris data.
+
+Isi JSON (data pertama sebagai contoh):
+{
+  "Kode": "PRD001",
+  "Nama": "Laptop ASUS Vivobook",
+  "Kategori": "Elektronik",
+  "Harga": 8500000,
+  "Stok": 12
+}
+... dan 3 produk lainnya di produk.json

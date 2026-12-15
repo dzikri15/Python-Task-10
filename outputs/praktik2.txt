@@ -1,0 +1,17 @@
+=== Baca dan Modifikasi Konfigurasi JSON ===
+Konfigurasi sebelum diubah:
+  aplikasi     : SI Akademik
+  versi        : 1.0.0
+  debug        : True
+  maks_koneksi : 50
+
+Perubahan disimpan ke konfigurasi.json
+Konfigurasi sesudah diubah (dibaca ulang):
+  aplikasi     : SI Akademik
+  versi        : 1.1.0
+  debug        : False
+  maks_koneksi : 100
+
+=== Uji Error Handling ===
+[ERROR] File konfigurasi tidak ditemukan: tidak_ada.json
+[ERROR] Format JSON rusak pada konfigurasi_rusak.json: Expecting property name enclosed in double quotes: line 1 column 19 (char 18)

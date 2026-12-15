@@ -1,0 +1,6 @@
+[2026-12-15 09:14:36] [INFO] Aplikasi SI Akademik dimulai
+[2026-12-15 09:14:36] [INFO] User dzikri15 berhasil login
+[2026-12-15 09:14:36] [DEBUG] Query data mahasiswa: 5 baris ditemukan
+[2026-12-15 09:14:36] [WARNING] Stok produk PRD003 tersisa 8 unit
+[2026-12-15 09:14:36] [ERROR] Gagal terhubung ke server email
+[2026-12-15 09:14:36] [INFO] Backup database selesai
